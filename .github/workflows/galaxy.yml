@@ -2,15 +2,13 @@
 name: Ansible Galaxy
 on:
   push:
-    branches:
-      - main
     tags:
       - "*"
 
 jobs:
   galaxy:
     name: Ansible Galaxy
-    uses: systemli/github-ansible-workflow/.github/workflows/ansible-galaxy-workflow.yaml@998371abb4f2b95d4cf6b78b1f978bad639a66e5 # v1.6.2
+    uses: systemli/github-ansible-workflow/.github/workflows/ansible-galaxy-workflow.yaml@6e1de3d2ac76136001b72dd19cb2029f67380e48 # v1.6.3
     with:
       git-branch: ${{ github.ref_name }}
     secrets:
